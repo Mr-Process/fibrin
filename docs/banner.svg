@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="fibrin">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1f16"/>
+      <stop offset="1" stop-color="#123524"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="220" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="220" fill="url(#bg)"/>
+    <g fill="none" stroke="#34d399" stroke-width="3" opacity="0.28"><path d="M760 220 C820 150 900 150 960 90 C1010 42 1070 40 1200 30"/><path d="M960 90 C1010 120 1060 128 1120 120"/><path d="M860 160 C840 120 850 70 900 30"/><path d="M1050 200 C1090 170 1130 160 1200 150"/></g>
+    <g transform="translate(48,54)">
+      <g transform="scale(1.0)">
+
+
+  <rect width="112" height="112" rx="26" fill="#0c2419"/>
+  <g stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 88 L24 24 L88 24 L88 88 Z"/>
+    <path d="M40 40 L40 72 M56 40 L56 72 M72 40 L72 72"/>
+    <path d="M24 56 L88 56"/>
+  </g>
+  <circle cx="88" cy="88" r="6" fill="#a7f3d0"/>
+  <circle cx="24" cy="24" r="5" fill="#a7f3d0"/>
+
+
+
+      </g>
+    </g>
+    <text x="196" y="112" fill="#ffffff" font-size="66" font-weight="700" font-family="Menlo, Monaco, Consolas, monospace">fibrin</text>
+    <text x="200" y="158" fill="#a7f3d0" font-size="25" font-family="Menlo, Monaco, Consolas, monospace">Hash it. Pin it to the vector.</text>
+    <text x="1152" y="196" text-anchor="end" fill="#a7f3d0" font-size="16" font-family="Menlo, Monaco, Consolas, monospace" opacity="0.85">Blood 0.0.26 · v0.1.0 · MIT</text>
+  </g>
+</svg>

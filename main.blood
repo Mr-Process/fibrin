@@ -1,0 +1,33 @@
+// Copyright (c) 2026 NovaTerra Ventures LLC
+// SPDX-License-Identifier: MIT
+
+namespace blood_crypto
+
+/// Lowercase hex of a 32-byte digest.
+fn hex32(d: [u8; 32]) -> str {
+    let bytes: [u8] = d
+    let s: str = ""
+    std.enc.push_hex(mut s, bytes, 32)
+    s
+}
+
+/// BLAKE3 of `text`, as lowercase hex.
+pub fn blake3_hex(text: str) -> str {
+    let bytes: [u8] = text
+    hex32(std.hash.blake3(bytes))
+}
+
+pub fn main() fails { std.sys.IoError } {
+    provide { std.sys.Host } {
+        std.sys.Stdio.write_out("empty  ${blake3_hex("")}\n")?
+        std.sys.Stdio.write_out("abc    ${blake3_hex("abc")}\n")?
+    }
+}
+
+test "blake3 of the empty input matches the official vector" {
+    assert blake3_hex("") == "af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262"
+}
+
+test "blake3 of abc matches the official vector" {
+    assert blake3_hex("abc") == "6437b3ac38465133ffb63b75273a8db548c558465d79db03fd359c6cd5bd9d85"
+}
